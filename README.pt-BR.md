@@ -4,7 +4,7 @@
 
 [![Licença: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE) ![Grátis](https://img.shields.io/badge/price-free-brightgreen)
 
-Flutter Fitness é um template gratuito de treino e atividade física construído com Flutter 3.44 e Material 3. São 8 telas com tema claro e escuro: início com anel de meta diária e estatísticas de atividade, detalhe do treino com a lista de exercícios, player de exercício com timer circular, tela de progresso com gráficos de linha e conquistas, planos de treino por nível, tela de nutrição com macros e consumo de água, perfil e ranking com pódio. Os gráficos e anéis são desenhados com CustomPaint, sem pacote de gráficos. Todos os dados são mocks locais, então o app roda sem backend, e os serviços http indicam onde uma API real entraria. Faz parte da faixa gratuita do catálogo [template.dev.br](https://template.dev.br).
+Flutter Fitness é um template gratuito de treino e atividade física construído com Flutter 3.44 e Material 3. São 8 telas com tema claro e escuro: início com anel de meta diária e estatísticas de atividade, detalhe do treino com a lista de exercícios, player de exercício com timer circular, tela de progresso com gráficos de linha e conquistas, planos de treino por nível, tela de nutrição com macros e consumo de água, perfil e ranking com pódio. Os gráficos e anéis são desenhados com CustomPaint, sem pacote de gráficos. Todos os dados são mocks locais, então o app roda sem backend, e os serviços http indicam onde uma API real entraria.
 
 ## Telas
 
@@ -107,13 +107,9 @@ Troque `seed` para mudar a cara do app inteiro: `ColorScheme.fromSeed` deriva to
 
 MVVM com provider. Cada tela tem um view model `ChangeNotifier` em `lib/ui/features/<feature>/view_models/`, provido via `ChangeNotifierProvider` em `lib/core/router.dart` e no shell de abas. Os repositórios são montados uma vez em `lib/core/app_repositories.dart` (raiz de composição) e compartilhados com o router e o shell; eles retornam dados mock através dos serviços em `lib/data/services/`.
 
-## Apoie o projeto
-
-Este template é gratuito e tem licença MIT. As doações mantêm os templates gratuitos atualizados a cada versão nova do Flutter: https://template.dev.br/doar?template=flutter-fitness
-
 ## Mais templates
 
-O catálogo completo, com templates grátis e premium, está em https://template.dev.br.
+Mais templates gratuitos (painéis admin, sistemas por segmento e apps Flutter): https://github.com/danilo62x?tab=repositories
 
 ## Licença
 

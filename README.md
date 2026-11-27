@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE) ![Free](https://img.shields.io/badge/price-free-brightgreen)
 
-Flutter Fitness is a free workout and activity tracking UI template built with Flutter 3.44 and Material 3. It has 8 screens with light and dark themes: a home with a daily goal ring and activity stats, a workout detail with the exercise list, an exercise player with a circular timer, a progress screen with line charts and achievements, training plans by level, a nutrition screen with macros and water intake, a profile, and a ranking with a podium. Charts and rings are drawn with CustomPaint, no chart package required. All data is local mock data, so the app runs with no backend, and the http service stubs mark where a real API would plug in. It is part of the free tier of the [template.dev.br](https://template.dev.br) catalog.
+Flutter Fitness is a free workout and activity tracking UI template built with Flutter 3.44 and Material 3. It has 8 screens with light and dark themes: a home with a daily goal ring and activity stats, a workout detail with the exercise list, an exercise player with a circular timer, a progress screen with line charts and achievements, training plans by level, a nutrition screen with macros and water intake, a profile, and a ranking with a podium. Charts and rings are drawn with CustomPaint, no chart package required. All data is local mock data, so the app runs with no backend, and the http service stubs mark where a real API would plug in.
 
 ## Screens
 
@@ -107,13 +107,9 @@ Change `seed` to re-skin the app: `ColorScheme.fromSeed` derives every surface a
 
 MVVM with provider. Each screen has a `ChangeNotifier` view model under `lib/ui/features/<feature>/view_models/`, provided through `ChangeNotifierProvider` in `lib/core/router.dart` and the tab shell. Repositories are built once in `lib/core/app_repositories.dart` (the composition root) and shared with the router and the shell; they return mock data through the API-shaped services in `lib/data/services/`.
 
-## Support this project
-
-This template is free and MIT licensed. Donations keep the free templates maintained and updated to new Flutter releases: https://template.dev.br/doar?template=flutter-fitness
-
 ## More templates
 
-The full catalog, free and premium, is at https://template.dev.br.
+More free templates (admin dashboards, vertical systems and Flutter apps): https://github.com/danilo62x?tab=repositories
 
 ## License
 
